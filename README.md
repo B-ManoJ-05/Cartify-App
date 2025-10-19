@@ -1,16 +1,42 @@
-# React + Vite
+### Hi there 👋, I'm BOYA MANOJ
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Frontend / React Developer**  
+I build learning/demo projects to practice modern web development patterns and improve my craft.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+### 🚀 Featured Project — Cartify
 
-## React Compiler
+**Cartify** is a modern e-commerce web application built with **React.js** and **React Router DOM**.  
+It showcases a complete shopping experience with product listing, product details,
+cart management and a responsive UI.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The project is designed as a **learning/demo project** for practicing:
+- Client-side routing with React Router DOM
+- Global state and cart logic
+- Reusable React components and clean structure
+- Responsive UI patterns for modern web apps
 
-## Expanding the ESLint configuration
+📌 *Repo link:* `https://github.com/<your-username>/cartify`  
+(Replace with your real link)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+### 🧰 Tech I Use
+
+`React` `React Router` `JavaScript` `HTML` `CSS` `Tailwind` `Git`
+
+---
+
+### 📫 Connect With Me
+
+- LinkedIn: `https://www.linkedin.com/in/...`
+- Email: `youremail@example.com`
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact)
+
